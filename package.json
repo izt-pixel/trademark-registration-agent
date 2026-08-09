@@ -1,0 +1,31 @@
+{
+  "name": "trademark-registration-agent",
+  "displayName": "商标注册助手",
+  "description": "通过一问一答方式，引导用户从第一步到注册完成逐步办理中国大陆商标注册的自定义 Agent（商标查询、类别选择、材料准备、申请提交、形式/实质审查、公告、领证、续展维护等）。",
+  "version": "1.0.0",
+  "publisher": "izhao",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "商标",
+    "商标注册",
+    "trademark",
+    "copilot",
+    "custom agent"
+  ],
+  "contributes": {
+    "chatAgents": [
+      {
+        "path": "./agents/trademark-registration.agent.md"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "vsce package"
+  }
+}

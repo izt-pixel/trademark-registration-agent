@@ -1,0 +1,5 @@
+node_modules/
+*.vsix
+vsce-log.txt
+*.log
+.vscode/
